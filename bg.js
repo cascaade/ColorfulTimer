@@ -39,7 +39,7 @@ setConfig({
 if (data.animated == true) {
     let pos = [0, 0]
     function move() {
-        if (!paused) {
+        if (interval) {
             pos[0]--;
             pos[1]--;
             if (pos[0] <= window.innerWidth * (-2)) {

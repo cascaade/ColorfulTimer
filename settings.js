@@ -1,8 +1,6 @@
 const settings = {
     "time": "15:00",
     "font": "'Roboto', sans-serif",
-    "anti_lag": true,
-    "color": "#ffffff",
 }
 
 document.getElementById("timer").style.fontFamily = settings.font
